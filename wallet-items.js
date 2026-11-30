@@ -21,7 +21,8 @@
             name.href='items.html?q='+row.code;name.className='wi-item-name';name.textContent=row.name;code.className='wi-item-code';code.textContent='Code '+row.code;td.append(name,code);tr.append(td);
             cell(tr,ItemSales.amount(row.amount_wei));
             const other=row.direction==='sold'?row.buyer:row.seller;
-            cell(tr,row.direction==='self'?'Same wallet':other.slice(0,10)+'…'+other.slice(-6),'https://scan.wemix.com/address/'+other);
+            const walletCell=cell(tr,row.direction==='self'?'Same wallet':other.slice(0,10)+'…'+other.slice(-6),'https://scan.wemix.com/address/'+other);
+            WalletNfts.render(walletCell,other,knownWalletNfts);
             cell(tr,'View receipt','https://scan.wemix.com/tx/'+row.tx_hash+'/event-logs');el('wiRows').append(tr);
         }
         el('wiCount').textContent=rows.length.toLocaleString()+' matching trade'+(rows.length===1?'':'s')+(search&&!finished?' · search incomplete':'');
@@ -40,6 +41,7 @@
         search={wallet,direction:el('wiDirection').value,days:Number(el('wiDays').value),limit};
         const url=new URL(location.href);for(const [key,value] of Object.entries(search))url.searchParams.set(key,value);history.replaceState(null,'',url);
         el('wiWallet').value=wallet;el('wiScan').href='https://scan.wemix.com/address/'+wallet;el('wiActivity').href='wallet.html?wallet='+wallet+'&sort=newest';el('wiLinks').hidden=false;
+        el('wiKnownNfts').replaceChildren();WalletNfts.render(el('wiKnownNfts'),wallet,knownWalletNfts);el('wiKnownNfts').hidden=false;
         controller=new AbortController();rows=[];result=null;progress=null;finished=false;page=0;render();
         for(const id of ['wiWallet','wiDirection','wiDays','wiLimit','wiStart'])el(id).disabled=true;el('wiStop').disabled=false;
         el('wiStatus').textContent='Finding the newest marketplace blocks…';el('wiCoverage').textContent='Search in progress. Results are incomplete until the selected result limit or lookback boundary is reached.';

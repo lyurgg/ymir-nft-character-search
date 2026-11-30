@@ -346,9 +346,9 @@ def main():
     Path("items.csv").write_text(items_csv(), encoding="utf-8-sig", newline="")
     from item_mappings import load_item_mappings
     Path("items.json").write_text(json.dumps(load_item_mappings(), ensure_ascii=False, indent=2), encoding="utf-8")
-    Path("item-sales.html").write_text(generate_item_sales(), encoding="utf-8")
+    Path("item-sales.html").write_text(generate_item_sales(characters), encoding="utf-8")
     from generate_wallet_items import generate_wallet_items
-    Path("wallet-items.html").write_text(generate_wallet_items(), encoding="utf-8")
+    Path("wallet-items.html").write_text(generate_wallet_items(characters), encoding="utf-8")
 
 
     print(

@@ -19,7 +19,7 @@ SOURCE_FILES = (
     "generate_reports.py", "reports-template.html", "reports.css", "reports.js", "wallet-investigation.json", "item-code-mappings.json",
     "generate_items.py", "items-template.html", "items.css", "items.js",
     "item-sales-template.html", "item-sales.css", "item-sales-core.js", "item-sales.js", "test_item_sales.cjs",
-    "item_mappings.py",
+    "item_mappings.py", "wallet-nfts.js", "test_wallet_nfts.cjs",
     "generate_wallet_items.py", "wallet-items-template.html", "wallet-items.css", "wallet-items-core.js", "wallet-items.js", "test_wallet_items.cjs",
 )
 PACKAGE = "ymir-browser-upload-v1"

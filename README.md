@@ -565,3 +565,5 @@ are skipped; enhancement levels and unique item instances are not inferred.
 `wallet-items-core.js`, and `wallet-items.js` build this page. Tests in
 `test_wallet_items.cjs` run through the existing frontend check. Upload the new
 sources and updated build/navigation files together; no workflow edit is needed.
+
+Buyer and seller addresses on Item purchases, and wallets on Wallet items, show known character NFTs as IGN (NFT ID). Snapshot ownership is labelled separately from history records, with expandable lists and links to character info and the ownership graph. These associations use the character database available at build time, not ownership at the trade date. Unknown wallets remain labelled as having no NFT link in this database.

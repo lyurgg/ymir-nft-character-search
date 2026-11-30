@@ -1,7 +1,1 @@
-CUSTOM WALLET ITEM COUNT
-
-Upload the six source files inside this folder to the GitHub repository ROOT in one commit. Skip this instructions file. This patch updates the Wallet items feature from the previous 36-file upload. No workflow edit is needed.
-
-The Newest matches field now accepts any positive whole number, including 1003. The count is preserved in shareable URLs and CSV exports. The search stops at that count or the selected lookback boundary, whichever comes first. Pagination remains 25 rows per page. Larger searches take longer.
-
-If you have not uploaded the Wallet items feature yet, use the updated complete github-upload-wallet-items folder instead.
+Upload the 15 source files in this folder to the GitHub repository ROOT in one commit. Skip this instruction file. The existing workflow will rebuild Item purchases and Wallet items with known NFT links from its current character database. No workflow edit or database upload is needed. This patch assumes the existing Wallet items feature is already uploaded. Do not upload generated HTML, local character history, or sample scan files.

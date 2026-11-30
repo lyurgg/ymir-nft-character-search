@@ -19,5 +19,14 @@
 .sales-table a {font-family:ui-monospace,monospace;font-size:14px;}
 .sales-pages {display:flex;gap:20px;align-items:center;justify-content:center;border-top:1px solid var(--line-soft);padding:18px;}
 .sales-empty {text-align:center;padding:20px;}
+.wallet-nfts {margin-top:10px;min-width:210px;max-width:320px;font-size:13px;line-height:1.5;color:var(--muted);}
+.wallet-nfts>div,.wallet-nfts details>div {margin:7px 0;}
+.sales-table .wallet-nfts a,.wallet-nfts a {font-family:var(--sans);font-size:14px;font-weight:800;overflow-wrap:anywhere;}
+.wallet-nfts span.nft-current,.wallet-nfts span.nft-history {display:block;font-size:11px;font-weight:800;}
+.nft-current {color:var(--ink);}
+.wallet-nfts summary {cursor:pointer;text-decoration:underline;margin:8px 0;font-weight:800;color:var(--ink);}
+.wallet-nfts details[open] {max-height:300px;overflow:auto;padding-right:8px;}
+.wallet-nft-graph {display:inline-block;margin-top:6px;}
+#wiKnownNfts {margin:18px 0;}
 .sales-paper [hidden] {display:none!important;}
 @media(max-width:650px){.sales-search,.sales-progress{padding:16px;}.sales-fields label{min-width:100%;}.sales-pages{gap:12px;}}

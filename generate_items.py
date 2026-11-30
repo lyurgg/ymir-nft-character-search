@@ -11,6 +11,39 @@ from item_mappings import load_item_mappings
 ROOT = Path(__file__).parent
 
 
+def known_wallet_nfts(characters=None):
+    """Index observed ownership, without assigning ownership at a trade's date."""
+    if characters is None:
+        from generate_html import load_characters, CSV_PATH
+        characters = load_characters(CSV_PATH)
+    wallets = {}
+    def address(value):
+        value = str(value or '').lower()
+        return value if re.fullmatch(r'0x[0-9a-f]{40}', value) and value != '0x'+'0'*40 else None
+    for character in characters:
+        nft = int(character['nft_id'])
+        market = character.get('market') or {}
+        current = address(market.get('owner'))
+        observed = {address(row.get('wallet')) for row in character.get('owner_history', [])}
+        for transfer in character.get('transfers', []):
+            observed.update(address(transfer.get(side)) for side in ('from', 'to'))
+        observed.add(current)
+        for wallet in observed - {None}:
+            wallets.setdefault(wallet, {})[nft] = {
+                'id': nft, 'name': character.get('character_name') or 'Unnamed character',
+                'current': wallet == current, 'checked_at': market.get('checked_at') if wallet == current else None,
+            }
+    return {wallet: sorted(rows.values(), key=lambda row: (not row['current'], row['id']))
+            for wallet, rows in sorted(wallets.items())}
+
+
+def wallet_nft_replacements(characters=None):
+    return {
+        '__KNOWN_WALLET_NFTS__': json.dumps(known_wallet_nfts(characters), ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c'),
+        '__WALLET_NFT_SCRIPT__': (ROOT / 'wallet-nfts.js').read_text(encoding='utf-8'),
+    }
+
+
 def load_items():
     data = load_item_mappings()
     if data.get('schema_version') != 1 or not isinstance(data.get('items'), dict):
@@ -65,7 +98,7 @@ def generate_items():
     return html
 
 
-def generate_item_sales():
+def generate_item_sales(characters=None):
     _, rows = load_items()
     html = (ROOT / 'item-sales-template.html').read_text(encoding='utf-8')
     replacements = {
@@ -74,6 +107,7 @@ def generate_item_sales():
         '__SALES_CORE__': (ROOT / 'item-sales-core.js').read_text(encoding='utf-8'),
         '__SALES_SCRIPT__': (ROOT / 'item-sales.js').read_text(encoding='utf-8'),
         '__SALE_NAMES__': json.dumps(dict(rows), ensure_ascii=False).replace('<', '\\u003c'),
+        **wallet_nft_replacements(characters),
     }
     for token, value in replacements.items():
         html = html.replace(token, value)

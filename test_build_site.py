@@ -22,6 +22,27 @@ def wallet_assets(root):
 
 
 class SiteArtifactTests(unittest.TestCase):
+    def test_wallet_nft_index_separates_snapshot_and_history(self):
+        from generate_items import known_wallet_nfts, generate_item_sales
+        from generate_wallet_items import generate_wallet_items
+        a, b, zero = '0x'+'a'*40, '0x'+'b'*40, '0x'+'0'*40
+        chars = [dict(nft_id=78, character_name='Name </script>', market={'owner': a.upper(), 'checked_at': '2026-11-30'},
+                      owner_history=[{'wallet': a}, {'wallet': b}, {'wallet': 'invalid'}],
+                      transfers=[{'from': b, 'to': zero}]),
+                 dict(nft_id=313, character_name='Other', market={}, owner_history=[{'wallet': b}], transfers=[])]
+        index = known_wallet_nfts(chars)
+        self.assertEqual(set(index), {a, b})
+        self.assertEqual(len(index[a]), 1)
+        self.assertTrue(index[a][0]['current'])
+        self.assertFalse(index[b][0]['current'])
+        self.assertFalse(index[b][1]['current'])
+        self.assertIsNone(index[b][0]['checked_at'])
+        for page in [generate_item_sales(chars), generate_wallet_items(chars)]:
+            self.assertIn('Name \\u003c/script>', page)
+            self.assertNotIn('__KNOWN_WALLET_NFTS__', page)
+            self.assertNotIn('__WALLET_NFT_SCRIPT__', page)
+            self.assertIn('WalletNfts.render', page)
+
     def test_missing_graph_cannot_publish(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)

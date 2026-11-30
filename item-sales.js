@@ -10,7 +10,7 @@
     function cell(row,text,url) {
         const td=document.createElement('td');
         if(url){const a=document.createElement('a');a.href=url;a.textContent=text;a.target='_blank';a.rel='noopener noreferrer';td.append(a);}else td.textContent=text;
-        row.append(td);
+        row.append(td);return td;
     }
     function render() {
         rows.sort((a,b)=>b.at-a.at||b.log_index-a.log_index);
@@ -18,7 +18,10 @@
         const body=el('salesRows');body.replaceChildren();
         for(const sale of rows.slice(page*50,page*50+50)){
             const tr=document.createElement('tr');cell(tr,stamp(sale.at));cell(tr,ItemSales.amount(sale.amount_wei));
-            for(const wallet of [sale.buyer,sale.seller])cell(tr,wallet.slice(0,10)+'…'+wallet.slice(-6),'https://scan.wemix.com/address/'+wallet);
+            for(const wallet of [sale.buyer,sale.seller]){
+                const td=cell(tr,wallet.slice(0,10)+'…'+wallet.slice(-6),'https://scan.wemix.com/address/'+wallet);
+                WalletNfts.render(td,wallet,knownWalletNfts);
+            }
             cell(tr,'View receipt','https://scan.wemix.com/tx/'+sale.tx_hash+'/event-logs');body.append(tr);
         }
         el('salesCount').textContent=rows.length.toLocaleString()+' purchase'+(rows.length===1?'':'s')+(complete?' · complete':' · incomplete');
