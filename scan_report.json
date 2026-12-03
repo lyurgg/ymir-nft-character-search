@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-02T13:45:34.422920+00:00",
-  "duration_seconds": 107.9,
+  "checked_at": "2026-12-03T14:46:45.677774+00:00",
+  "duration_seconds": 143.8,
   "attempted": 5000,
-  "successful": 4228,
-  "archived": 4228,
-  "new_characters": 0,
+  "successful": 4231,
+  "archived": 4231,
+  "new_characters": 3,
   "failed_ids": [
-    2,
     1,
-    3
+    3,
+    2
   ],
   "missing_archived_ids": [],
   "market_failed_ids": [],
