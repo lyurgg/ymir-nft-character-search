@@ -1,7 +1,7 @@
 {
   "_format": "ymir-split-json-v1",
   "kind": "array-field",
-  "record_count": 244889,
+  "record_count": 252031,
   "parts": [
     {
       "file": "funding_history.part-001-dd855902ee43.json",
@@ -466,10 +466,28 @@
       "records": 3149
     },
     {
-      "file": "funding_history.part-078-4dd36b09161d.json",
-      "bytes": 751456,
-      "sha256": "4dd36b09161d899f819725ef1dd4f98642b1415e94cb2d28695d3cc0c8d76593",
-      "records": 2367
+      "file": "funding_history.part-078-6ec49c133d60.json",
+      "bytes": 999717,
+      "sha256": "6ec49c133d60b08dbfa4c70482e8bc6067913e10a39cfb0fc2ce96f5073828a0",
+      "records": 3145
+    },
+    {
+      "file": "funding_history.part-079-acd5bfece3f4.json",
+      "bytes": 999809,
+      "sha256": "acd5bfece3f4ba7294e11b386fe80d686869a358a33961aeddaaf7f61276b9d2",
+      "records": 3147
+    },
+    {
+      "file": "funding_history.part-080-3c4b8078b531.json",
+      "bytes": 999702,
+      "sha256": "3c4b8078b5313d7b8fd0f4bd4ac831cc31d567ff875182ce7a7f0695b6e65f54",
+      "records": 3152
+    },
+    {
+      "file": "funding_history.part-081-94917c8aa876.json",
+      "bytes": 20683,
+      "sha256": "94917c8aa87656239a47eaf05f0e927bf74fe0fa503bcfdebe51cd6a60db7f9f",
+      "records": 65
     }
   ],
   "field": "transfers",
@@ -477,54 +495,54 @@
     "schema_version": 1,
     "chain_id": 1111,
     "asset": "WEMIX",
-    "checked_at": "2026-12-05T22:42:57.200201+00:00",
+    "checked_at": "2026-12-06T22:44:24.968294+00:00",
     "coverage": [
       {
         "wallet": "0x61f41cf8304d52085bb03d9f1b66921a24e9f54d",
         "complete": true,
-        "records_checked": 31,
-        "attempted_at": "2026-12-05T22:42:58.577103+00:00",
-        "checked_at": "2026-12-05T22:42:59.383890+00:00",
+        "records_checked": 33,
+        "attempted_at": "2026-12-06T22:44:26.050274+00:00",
+        "checked_at": "2026-12-06T22:44:26.997350+00:00",
         "incremental": true
       },
       {
         "wallet": "0x7c60296f746d1ab31357dc1450023494f077e996",
         "complete": true,
         "records_checked": 398,
-        "attempted_at": "2026-12-05T22:42:59.383931+00:00",
-        "checked_at": "2026-12-05T22:43:00.185557+00:00",
+        "attempted_at": "2026-12-06T22:44:26.997377+00:00",
+        "checked_at": "2026-12-06T22:44:27.998578+00:00",
         "incremental": true
       },
       {
         "wallet": "0x7dda6bdce0a579a5470ba0cd7f341c9bf2d8abb4",
         "complete": true,
         "records_checked": 1000,
-        "attempted_at": "2026-12-05T22:43:00.185586+00:00",
-        "checked_at": "2026-12-05T22:43:01.267034+00:00",
+        "attempted_at": "2026-12-06T22:44:27.998600+00:00",
+        "checked_at": "2026-12-06T22:44:29.189273+00:00",
         "incremental": true
       },
       {
         "wallet": "0x93c0c224cbc91a16caacf9443431f743fd5d4719",
         "complete": true,
         "records_checked": 1000,
-        "attempted_at": "2026-12-05T22:43:01.267061+00:00",
-        "checked_at": "2026-12-05T22:43:02.352745+00:00",
+        "attempted_at": "2026-12-06T22:44:29.189295+00:00",
+        "checked_at": "2026-12-06T22:44:30.482389+00:00",
         "incremental": true
       },
       {
         "wallet": "0xb61a190f2b87a244460a080eaf3cd1490d01043a",
         "complete": true,
         "records_checked": 109,
-        "attempted_at": "2026-12-05T22:43:02.352772+00:00",
-        "checked_at": "2026-12-05T22:43:03.120313+00:00",
+        "attempted_at": "2026-12-06T22:44:30.482411+00:00",
+        "checked_at": "2026-12-06T22:44:31.318616+00:00",
         "incremental": true
       },
       {
         "wallet": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
         "complete": false,
         "records_checked": 3000,
-        "attempted_at": "2026-11-21T21:33:37.242829+00:00",
-        "checked_at": "2026-11-21T21:33:42.158261+00:00"
+        "attempted_at": "2026-12-06T22:44:38.168474+00:00",
+        "checked_at": "2026-12-06T22:44:42.943337+00:00"
       },
       {
         "wallet": "0x3369163dca8f3ab294b208c678a5aa8fee7b6009",
@@ -592,29 +610,33 @@
         "wallet": "0x02138384602ded5059d096d8b298d0a3332ac1e8",
         "complete": true,
         "records_checked": 8,
-        "attempted_at": "2026-11-21T21:33:29.650936+00:00",
-        "checked_at": "2026-11-21T21:33:30.372600+00:00"
+        "attempted_at": "2026-12-06T22:44:31.318635+00:00",
+        "checked_at": "2026-12-06T22:44:32.072225+00:00",
+        "incremental": true
       },
       {
         "wallet": "0x03ac2718b64a944b744fd88a59dc019d456ddfad",
         "complete": true,
         "records_checked": 2,
-        "attempted_at": "2026-11-21T21:33:30.372628+00:00",
-        "checked_at": "2026-11-21T21:33:31.097094+00:00"
+        "attempted_at": "2026-12-06T22:44:32.072242+00:00",
+        "checked_at": "2026-12-06T22:44:32.782814+00:00",
+        "incremental": true
       },
       {
         "wallet": "0x06c97fe8398ccd12ce4c6c8895c10d1f82190de7",
         "complete": true,
-        "records_checked": 54,
-        "attempted_at": "2026-11-21T21:33:31.097128+00:00",
-        "checked_at": "2026-11-21T21:33:31.906305+00:00"
+        "records_checked": 56,
+        "attempted_at": "2026-12-06T22:44:32.782829+00:00",
+        "checked_at": "2026-12-06T22:44:33.572860+00:00",
+        "incremental": true
       },
       {
         "wallet": "0x08c3da16fc7ad184ccbc311b1ed147f536d49632",
         "complete": true,
         "records_checked": 8,
-        "attempted_at": "2026-11-21T21:33:31.906338+00:00",
-        "checked_at": "2026-11-21T21:33:32.649203+00:00"
+        "attempted_at": "2026-12-06T22:44:33.572876+00:00",
+        "checked_at": "2026-12-06T22:44:34.289346+00:00",
+        "incremental": true
       },
       {
         "wallet": "0x08ce6a716326adef9ccb77d53b334d895534f9de",
@@ -627,15 +649,17 @@
         "wallet": "0x09336add911d2e11c5fa18552b61407c865bbe52",
         "complete": true,
         "records_checked": 2,
-        "attempted_at": "2026-11-21T21:33:33.578208+00:00",
-        "checked_at": "2026-11-21T21:33:34.288861+00:00"
+        "attempted_at": "2026-12-06T22:44:34.289362+00:00",
+        "checked_at": "2026-12-06T22:44:35.011092+00:00",
+        "incremental": true
       },
       {
         "wallet": "0x09573a65047f517a8cd7a3f02362c1d9dc60000c",
         "complete": true,
         "records_checked": 6,
-        "attempted_at": "2026-11-21T21:33:34.288891+00:00",
-        "checked_at": "2026-11-21T21:33:35.019624+00:00"
+        "attempted_at": "2026-12-06T22:44:35.953117+00:00",
+        "checked_at": "2026-12-06T22:44:36.677666+00:00",
+        "incremental": true
       },
       {
         "wallet": "0x0a83313b5e12b0e7561c6f60848f327d8a0be915",
@@ -648,36 +672,41 @@
         "wallet": "0x0bbd1480f950a3e88865c815301bf9fd492a8609",
         "complete": true,
         "records_checked": 36,
-        "attempted_at": "2026-11-21T21:33:35.731101+00:00",
-        "checked_at": "2026-11-21T21:33:36.466817+00:00"
+        "attempted_at": "2026-12-06T22:44:36.677687+00:00",
+        "checked_at": "2026-12-06T22:44:37.419733+00:00",
+        "incremental": true
       },
       {
         "wallet": "0x0caa6de04d6dd5db87dfaabfd4e597dc00107b4a",
         "complete": true,
         "records_checked": 44,
-        "attempted_at": "2026-11-21T21:33:36.466847+00:00",
-        "checked_at": "2026-11-21T21:33:37.242798+00:00"
+        "attempted_at": "2026-12-06T22:44:37.419751+00:00",
+        "checked_at": "2026-12-06T22:44:38.168457+00:00",
+        "incremental": true
       },
       {
         "wallet": "0x0d6d71e86eff6091722657ea9449802d7f9f25f6",
         "complete": true,
         "records_checked": 4,
-        "attempted_at": "2026-11-21T21:33:42.158301+00:00",
-        "checked_at": "2026-11-21T21:33:42.868603+00:00"
+        "attempted_at": "2026-12-06T22:44:42.943358+00:00",
+        "checked_at": "2026-12-06T22:44:43.663965+00:00",
+        "incremental": true
       },
       {
         "wallet": "0x11220b6ae4228d608c01b0c6ecd7f29dd219f6d7",
         "complete": true,
         "records_checked": 22,
-        "attempted_at": "2026-11-21T21:33:42.868643+00:00",
-        "checked_at": "2026-11-21T21:33:43.607163+00:00"
+        "attempted_at": "2026-12-06T22:44:43.663984+00:00",
+        "checked_at": "2026-12-06T22:44:44.400213+00:00",
+        "incremental": true
       },
       {
         "wallet": "0x128fb008ab1ae052ddf8793a0aae977088cf59ba",
         "complete": true,
         "records_checked": 6,
-        "attempted_at": "2026-11-21T21:33:43.607196+00:00",
-        "checked_at": "2026-11-21T21:33:44.334137+00:00"
+        "attempted_at": "2026-12-06T22:44:44.400231+00:00",
+        "checked_at": "2026-12-06T22:44:45.108752+00:00",
+        "incremental": true
       },
       {
         "wallet": "0x006ddde92d8a5637f05359cd9ec33e3c44f70e3d",
@@ -788,8 +817,8 @@
         "wallet": "0x001779c17a73aaa103b164fd5b13548e2c19034a",
         "complete": false,
         "records_checked": 3000,
-        "attempted_at": "2026-11-21T21:34:01.463717+00:00",
-        "checked_at": "2026-11-21T21:34:04.677918+00:00"
+        "attempted_at": "2026-12-06T22:44:45.108768+00:00",
+        "checked_at": "2026-12-06T22:44:48.388015+00:00"
       },
       {
         "wallet": "0x022ccc7efcb2822fa130665f6c962109e7f2392e",
@@ -829,9 +858,10 @@
       {
         "wallet": "0x035ae7d933dcbfe617ffba194a88af0c2867b90c",
         "complete": true,
-        "records_checked": 776,
-        "attempted_at": "2026-11-21T21:34:08.989403+00:00",
-        "checked_at": "2026-11-21T21:34:09.916142+00:00"
+        "records_checked": 777,
+        "attempted_at": "2026-12-06T22:44:48.388036+00:00",
+        "checked_at": "2026-12-06T22:44:49.533706+00:00",
+        "incremental": true
       },
       {
         "wallet": "0x0381857a1bccceddd23a93495032bbd3f13bef36",
@@ -913,9 +943,10 @@
       {
         "wallet": "0x0458bc51032d3e36babd1a9ca1a505ae1d8b29e4",
         "complete": true,
-        "records_checked": 407,
-        "attempted_at": "2026-11-21T21:34:19.032752+00:00",
-        "checked_at": "2026-11-21T21:34:20.015148+00:00"
+        "records_checked": 409,
+        "attempted_at": "2026-12-06T22:44:49.533727+00:00",
+        "checked_at": "2026-12-06T22:44:50.396492+00:00",
+        "incremental": true
       },
       {
         "wallet": "0x048bea8a8fe442f3ecd684757aa86ea955069e34",
@@ -12501,6 +12532,566 @@
         "records_checked": 14,
         "attempted_at": "2026-12-05T22:44:30.002496+00:00",
         "checked_at": "2026-12-05T22:44:30.667629+00:00"
+      },
+      {
+        "wallet": "0x2f341081134d62f24d4f3a7ca36632d44a208c88",
+        "complete": true,
+        "records_checked": 2,
+        "attempted_at": "2026-12-06T22:44:51.370637+00:00",
+        "checked_at": "2026-12-06T22:44:52.094279+00:00"
+      },
+      {
+        "wallet": "0x2f679fcedaa661cc8c8cc0fac2f0ab52cb76810a",
+        "complete": true,
+        "records_checked": 14,
+        "attempted_at": "2026-12-06T22:44:52.094300+00:00",
+        "checked_at": "2026-12-06T22:44:52.807448+00:00"
+      },
+      {
+        "wallet": "0x2f7f56ff831bebf9110de768df9f069f6c635916",
+        "complete": true,
+        "records_checked": 75,
+        "attempted_at": "2026-12-06T22:44:52.807464+00:00",
+        "checked_at": "2026-12-06T22:44:53.594991+00:00"
+      },
+      {
+        "wallet": "0x306b51391a10d0ec90ded92b9aa7f89b3e7eaa0a",
+        "complete": true,
+        "records_checked": 6,
+        "attempted_at": "2026-12-06T22:44:53.595007+00:00",
+        "checked_at": "2026-12-06T22:44:54.337125+00:00"
+      },
+      {
+        "wallet": "0x31a7af1685dc3b698b7394932eb2cf9b59ac07a3",
+        "complete": true,
+        "records_checked": 49,
+        "attempted_at": "2026-12-06T22:44:54.337141+00:00",
+        "checked_at": "2026-12-06T22:44:55.054205+00:00"
+      },
+      {
+        "wallet": "0x323e2fcfe9848c1cea60d063b48028302e097c53",
+        "complete": true,
+        "records_checked": 6,
+        "attempted_at": "2026-12-06T22:44:55.054220+00:00",
+        "checked_at": "2026-12-06T22:44:55.758425+00:00"
+      },
+      {
+        "wallet": "0x3305eb80d5ef41ae17bb1d9a13ff597347d693e8",
+        "complete": true,
+        "records_checked": 2,
+        "attempted_at": "2026-12-06T22:44:55.758441+00:00",
+        "checked_at": "2026-12-06T22:44:56.466783+00:00"
+      },
+      {
+        "wallet": "0x330ae464a34573c127e14289519242feca063d81",
+        "complete": true,
+        "records_checked": 4,
+        "attempted_at": "2026-12-06T22:44:56.466798+00:00",
+        "checked_at": "2026-12-06T22:44:57.171008+00:00"
+      },
+      {
+        "wallet": "0x332bd1965e005bca4184469d9cf9e5c1c757b06c",
+        "complete": true,
+        "records_checked": 14,
+        "attempted_at": "2026-12-06T22:44:57.171023+00:00",
+        "checked_at": "2026-12-06T22:44:57.893205+00:00"
+      },
+      {
+        "wallet": "0x34eae4c990b44c0376011344a8a2860cc6ec44af",
+        "complete": true,
+        "records_checked": 6,
+        "attempted_at": "2026-12-06T22:44:57.893219+00:00",
+        "checked_at": "2026-12-06T22:44:58.612810+00:00"
+      },
+      {
+        "wallet": "0x35cbf64b7bde051463d557a961b028e576888f3e",
+        "complete": true,
+        "records_checked": 2,
+        "attempted_at": "2026-12-06T22:44:59.568128+00:00",
+        "checked_at": "2026-12-06T22:45:00.382715+00:00"
+      },
+      {
+        "wallet": "0x35ef2fbdbc4ea2729386904b6722a03ae841c339",
+        "complete": true,
+        "records_checked": 4,
+        "attempted_at": "2026-12-06T22:45:00.382735+00:00",
+        "checked_at": "2026-12-06T22:45:01.118711+00:00"
+      },
+      {
+        "wallet": "0x36076fb586f5fd07573461b152cffdf9b4919414",
+        "complete": true,
+        "records_checked": 4,
+        "attempted_at": "2026-12-06T22:45:01.118729+00:00",
+        "checked_at": "2026-12-06T22:45:01.833977+00:00"
+      },
+      {
+        "wallet": "0x3608ea511a321c8d44f0110d52b80c38c9f2e2f0",
+        "complete": true,
+        "records_checked": 8,
+        "attempted_at": "2026-12-06T22:45:01.833993+00:00",
+        "checked_at": "2026-12-06T22:45:02.564725+00:00"
+      },
+      {
+        "wallet": "0x3644cd24fb5819e2b3556a38193ff543d1a17b4c",
+        "complete": true,
+        "records_checked": 385,
+        "attempted_at": "2026-12-06T22:45:03.209615+00:00",
+        "checked_at": "2026-12-06T22:45:04.159721+00:00"
+      },
+      {
+        "wallet": "0x3688a82abc5a774ed3c829e913ceba9a6e3fa45d",
+        "complete": true,
+        "records_checked": 56,
+        "attempted_at": "2026-12-06T22:45:04.159743+00:00",
+        "checked_at": "2026-12-06T22:45:04.963253+00:00"
+      },
+      {
+        "wallet": "0x37a484e4af527d9425515d3079481f3b87441548",
+        "complete": true,
+        "records_checked": 10,
+        "attempted_at": "2026-12-06T22:45:04.963271+00:00",
+        "checked_at": "2026-12-06T22:45:05.676690+00:00"
+      },
+      {
+        "wallet": "0x3802ed3cf1493c61f4f9b28d56c62402714cdc36",
+        "complete": true,
+        "records_checked": 38,
+        "attempted_at": "2026-12-06T22:45:05.676704+00:00",
+        "checked_at": "2026-12-06T22:45:06.390004+00:00"
+      },
+      {
+        "wallet": "0x3886611a30b8b0a0fbff8c66fb46a3bc812ba46b",
+        "complete": true,
+        "records_checked": 4,
+        "attempted_at": "2026-12-06T22:45:06.390019+00:00",
+        "checked_at": "2026-12-06T22:45:07.106059+00:00"
+      },
+      {
+        "wallet": "0x38a467a9e5ff29fbe80c9a86c61843d376612d89",
+        "complete": true,
+        "records_checked": 54,
+        "attempted_at": "2026-12-06T22:45:07.106074+00:00",
+        "checked_at": "2026-12-06T22:45:07.812124+00:00"
+      },
+      {
+        "wallet": "0x38adef5dda2370d3d92bda5973ddf77c1ed59f90",
+        "complete": true,
+        "records_checked": 9,
+        "attempted_at": "2026-12-06T22:45:08.779826+00:00",
+        "checked_at": "2026-12-06T22:45:09.484780+00:00"
+      },
+      {
+        "wallet": "0x38e13c0e6cb3f95af2aac9a25582eab1b83a0baa",
+        "complete": true,
+        "records_checked": 48,
+        "attempted_at": "2026-12-06T22:45:09.484797+00:00",
+        "checked_at": "2026-12-06T22:45:10.228114+00:00"
+      },
+      {
+        "wallet": "0x3a37510944559d1bf0196c9a2315ac77410644a9",
+        "complete": true,
+        "records_checked": 171,
+        "attempted_at": "2026-12-06T22:45:10.228128+00:00",
+        "checked_at": "2026-12-06T22:45:11.173049+00:00"
+      },
+      {
+        "wallet": "0x3b3d7edbfe20fb4917faa172df103c6cc649319d",
+        "complete": true,
+        "records_checked": 4,
+        "attempted_at": "2026-12-06T22:45:11.173064+00:00",
+        "checked_at": "2026-12-06T22:45:11.953684+00:00"
+      },
+      {
+        "wallet": "0x3b5a78ad766a777d145e60962bbd0c2479fb8578",
+        "complete": true,
+        "records_checked": 40,
+        "attempted_at": "2026-12-06T22:45:11.953698+00:00",
+        "checked_at": "2026-12-06T22:45:12.732968+00:00"
+      },
+      {
+        "wallet": "0x3be03e6a36413e2b4386e37fb93cbf7fc3c3026d",
+        "complete": true,
+        "records_checked": 71,
+        "attempted_at": "2026-12-06T22:45:12.732982+00:00",
+        "checked_at": "2026-12-06T22:45:13.513278+00:00"
+      },
+      {
+        "wallet": "0x3be21cb11f399a0e766bb5215a4156efb1f2762d",
+        "complete": true,
+        "records_checked": 4,
+        "attempted_at": "2026-12-06T22:45:13.513293+00:00",
+        "checked_at": "2026-12-06T22:45:14.221050+00:00"
+      },
+      {
+        "wallet": "0x3d2835ea183c7737e3731b2c35ee28ed0110ded5",
+        "complete": true,
+        "records_checked": 52,
+        "attempted_at": "2026-12-06T22:45:14.221064+00:00",
+        "checked_at": "2026-12-06T22:45:15.002303+00:00"
+      },
+      {
+        "wallet": "0x3daaf800c23e07f0f12a5f6f863527951235a924",
+        "complete": true,
+        "records_checked": 20,
+        "attempted_at": "2026-12-06T22:45:15.002344+00:00",
+        "checked_at": "2026-12-06T22:45:15.721017+00:00"
+      },
+      {
+        "wallet": "0x3e83f965b12f889a3697244c30d69043e5ed513b",
+        "complete": true,
+        "records_checked": 7,
+        "attempted_at": "2026-12-06T22:45:15.721032+00:00",
+        "checked_at": "2026-12-06T22:45:16.430776+00:00"
+      },
+      {
+        "wallet": "0x3f70a845975a7a7912905b503ca92cfb84767f63",
+        "complete": true,
+        "records_checked": 8,
+        "attempted_at": "2026-12-06T22:45:17.380303+00:00",
+        "checked_at": "2026-12-06T22:45:18.116629+00:00"
+      },
+      {
+        "wallet": "0x3fca5a556f0def66516e80a19de6586939dab94c",
+        "complete": true,
+        "records_checked": 10,
+        "attempted_at": "2026-12-06T22:45:18.116648+00:00",
+        "checked_at": "2026-12-06T22:45:18.830013+00:00"
+      },
+      {
+        "wallet": "0x40defdc9d2d48538f44917673bf5938faeaa69a8",
+        "complete": true,
+        "records_checked": 4,
+        "attempted_at": "2026-12-06T22:45:18.830028+00:00",
+        "checked_at": "2026-12-06T22:45:19.538183+00:00"
+      },
+      {
+        "wallet": "0x427817229b35d8d5ae1e8a39172ee6c3f6bf582a",
+        "complete": true,
+        "records_checked": 26,
+        "attempted_at": "2026-12-06T22:45:19.538197+00:00",
+        "checked_at": "2026-12-06T22:45:20.252484+00:00"
+      },
+      {
+        "wallet": "0x449af9296406ed7ae112bef2e3bac52c94456275",
+        "complete": true,
+        "records_checked": 32,
+        "attempted_at": "2026-12-06T22:45:20.252498+00:00",
+        "checked_at": "2026-12-06T22:45:20.971799+00:00"
+      },
+      {
+        "wallet": "0x46b9439c68cfc9c78fd7d9c264a52160913caad7",
+        "complete": true,
+        "records_checked": 79,
+        "attempted_at": "2026-12-06T22:45:20.971812+00:00",
+        "checked_at": "2026-12-06T22:45:21.708219+00:00"
+      },
+      {
+        "wallet": "0x4927fecb27ffb141bb7520a8453b78f6ce4617e9",
+        "complete": true,
+        "records_checked": 42,
+        "attempted_at": "2026-12-06T22:45:21.708233+00:00",
+        "checked_at": "2026-12-06T22:45:22.494986+00:00"
+      },
+      {
+        "wallet": "0x4aeb77b96b5b423a2e597e946bb12982fa25778a",
+        "complete": true,
+        "records_checked": 415,
+        "attempted_at": "2026-12-06T22:45:22.495001+00:00",
+        "checked_at": "2026-12-06T22:45:23.353544+00:00"
+      },
+      {
+        "wallet": "0x4e1dd47c995f64bf7c7587ad73a107951df6967f",
+        "complete": true,
+        "records_checked": 4,
+        "attempted_at": "2026-12-06T22:45:23.353560+00:00",
+        "checked_at": "2026-12-06T22:45:24.110541+00:00"
+      },
+      {
+        "wallet": "0x4e3e28d07db4666812b3cd12c85d47b3bd860b42",
+        "complete": true,
+        "records_checked": 164,
+        "attempted_at": "2026-12-06T22:45:24.110556+00:00",
+        "checked_at": "2026-12-06T22:45:24.986217+00:00"
+      },
+      {
+        "wallet": "0x4ec232808d582fe666b8e5e28c6ce1389e80c80b",
+        "complete": true,
+        "records_checked": 2,
+        "attempted_at": "2026-12-06T22:45:25.945004+00:00",
+        "checked_at": "2026-12-06T22:45:26.664699+00:00"
+      },
+      {
+        "wallet": "0x4f45bd51d1ce5c6e31da037e58adf3152bfaa97e",
+        "complete": true,
+        "records_checked": 38,
+        "attempted_at": "2026-12-06T22:45:26.664718+00:00",
+        "checked_at": "2026-12-06T22:45:27.391143+00:00"
+      },
+      {
+        "wallet": "0x506d8d1f7fd86713f71c8027dd4277fc8e9e9bc2",
+        "complete": true,
+        "records_checked": 133,
+        "attempted_at": "2026-12-06T22:45:27.391160+00:00",
+        "checked_at": "2026-12-06T22:45:28.137419+00:00"
+      },
+      {
+        "wallet": "0x50b28d7e56bb4a8b203325f6506542196c73df34",
+        "complete": true,
+        "records_checked": 21,
+        "attempted_at": "2026-12-06T22:45:28.137434+00:00",
+        "checked_at": "2026-12-06T22:45:29.350150+00:00"
+      },
+      {
+        "wallet": "0x51202d738392cbd858f49f3fd2d4a9d030a07903",
+        "complete": true,
+        "records_checked": 2,
+        "attempted_at": "2026-12-06T22:45:29.350165+00:00",
+        "checked_at": "2026-12-06T22:45:30.054780+00:00"
+      },
+      {
+        "wallet": "0x517ca553376ae7982bb797628f5f42610e0bcc45",
+        "complete": true,
+        "records_checked": 74,
+        "attempted_at": "2026-12-06T22:45:30.054794+00:00",
+        "checked_at": "2026-12-06T22:45:30.833768+00:00"
+      },
+      {
+        "wallet": "0x51867dfa8218a3ca62052ae2e9f0f17d11d0aafe",
+        "complete": true,
+        "records_checked": 35,
+        "attempted_at": "2026-12-06T22:45:30.833784+00:00",
+        "checked_at": "2026-12-06T22:45:31.555401+00:00"
+      },
+      {
+        "wallet": "0x5186a7b1fced6768b7e24b6480e5de5f1c732b73",
+        "complete": true,
+        "records_checked": 2,
+        "attempted_at": "2026-12-06T22:45:32.201889+00:00",
+        "checked_at": "2026-12-06T22:45:32.887680+00:00"
+      },
+      {
+        "wallet": "0x519c5f1743d94656c173b0cf8ee9fc1a85ea9176",
+        "complete": true,
+        "records_checked": 41,
+        "attempted_at": "2026-12-06T22:45:32.887698+00:00",
+        "checked_at": "2026-12-06T22:45:33.604806+00:00"
+      },
+      {
+        "wallet": "0x51afe301f34fd1363e9997efeef5a12ce7204091",
+        "complete": true,
+        "records_checked": 662,
+        "attempted_at": "2026-12-06T22:45:33.604823+00:00",
+        "checked_at": "2026-12-06T22:45:34.535926+00:00"
+      },
+      {
+        "wallet": "0x51ba7ff07691d4d2da2fbcde996993bc9aea33b1",
+        "complete": true,
+        "records_checked": 2,
+        "attempted_at": "2026-12-06T22:45:35.503142+00:00",
+        "checked_at": "2026-12-06T22:45:36.215866+00:00"
+      },
+      {
+        "wallet": "0x51c1fdcfa2acbd78877217abe2a236a07d1221d4",
+        "complete": true,
+        "records_checked": 12,
+        "attempted_at": "2026-12-06T22:45:36.215888+00:00",
+        "checked_at": "2026-12-06T22:45:37.089229+00:00"
+      },
+      {
+        "wallet": "0x51e54b15a0ed142d445fce652d00fb40e030ba96",
+        "complete": true,
+        "records_checked": 50,
+        "attempted_at": "2026-12-06T22:45:37.089246+00:00",
+        "checked_at": "2026-12-06T22:45:37.820024+00:00"
+      },
+      {
+        "wallet": "0x51ebd18362f06c9a88b73f6c10e84ab7df019e0b",
+        "complete": true,
+        "records_checked": 312,
+        "attempted_at": "2026-12-06T22:45:37.820038+00:00",
+        "checked_at": "2026-12-06T22:45:38.602289+00:00"
+      },
+      {
+        "wallet": "0x5207510c2ae0bbacda08d2ca3b8a3092db756555",
+        "complete": false,
+        "records_checked": 3000,
+        "attempted_at": "2026-12-06T22:45:38.602319+00:00",
+        "checked_at": "2026-12-06T22:45:42.330173+00:00"
+      },
+      {
+        "wallet": "0x522a057eac122cc91d6d5f8b7c26e25c1a84292c",
+        "complete": true,
+        "records_checked": 958,
+        "attempted_at": "2026-12-06T22:45:42.330192+00:00",
+        "checked_at": "2026-12-06T22:45:43.389271+00:00"
+      },
+      {
+        "wallet": "0x5233226bf0b3b794f57649889decc2d8856df0eb",
+        "complete": true,
+        "records_checked": 138,
+        "attempted_at": "2026-12-06T22:45:43.389289+00:00",
+        "checked_at": "2026-12-06T22:45:44.121777+00:00"
+      },
+      {
+        "wallet": "0x52346d2a2e8063fd6d9679b273f45a3d419e7d37",
+        "complete": true,
+        "records_checked": 61,
+        "attempted_at": "2026-12-06T22:45:44.121795+00:00",
+        "checked_at": "2026-12-06T22:45:44.968298+00:00"
+      },
+      {
+        "wallet": "0x524b7b805be713a19ff4bb0ea43ea0b164b2aa8d",
+        "complete": true,
+        "records_checked": 303,
+        "attempted_at": "2026-12-06T22:45:44.968336+00:00",
+        "checked_at": "2026-12-06T22:45:45.746095+00:00"
+      },
+      {
+        "wallet": "0x5259fd8f10ab6ee031b5bef97d1605df1a934a88",
+        "complete": true,
+        "records_checked": 22,
+        "attempted_at": "2026-12-06T22:45:45.746111+00:00",
+        "checked_at": "2026-12-06T22:45:46.485035+00:00"
+      },
+      {
+        "wallet": "0x526e017ed7df336e458cfe04578ba3f9906fb172",
+        "complete": true,
+        "records_checked": 301,
+        "attempted_at": "2026-12-06T22:45:47.461988+00:00",
+        "checked_at": "2026-12-06T22:45:48.289524+00:00"
+      },
+      {
+        "wallet": "0x5279f66ee038101479a56f6c3338174c7ddc4482",
+        "complete": true,
+        "records_checked": 2,
+        "attempted_at": "2026-12-06T22:45:48.289543+00:00",
+        "checked_at": "2026-12-06T22:45:49.003480+00:00"
+      },
+      {
+        "wallet": "0x529f9f93c5dd64428c5fe08b1a1dd26868afbc14",
+        "complete": true,
+        "records_checked": 68,
+        "attempted_at": "2026-12-06T22:45:49.003496+00:00",
+        "checked_at": "2026-12-06T22:45:49.772745+00:00"
+      },
+      {
+        "wallet": "0x52ab9c9d09c0cffa858e199a1c0590e4335f8d2a",
+        "complete": true,
+        "records_checked": 62,
+        "attempted_at": "2026-12-06T22:45:49.772759+00:00",
+        "checked_at": "2026-12-06T22:45:50.546120+00:00"
+      },
+      {
+        "wallet": "0x52b4ccb63fdb0c72d6221376f4c88dc75a5c5e11",
+        "complete": true,
+        "records_checked": 9,
+        "attempted_at": "2026-12-06T22:45:50.546135+00:00",
+        "checked_at": "2026-12-06T22:45:51.406396+00:00"
+      },
+      {
+        "wallet": "0x52bca5de4358fbb6a779709df3cb6dfbc9974596",
+        "complete": true,
+        "records_checked": 2,
+        "attempted_at": "2026-12-06T22:45:51.406409+00:00",
+        "checked_at": "2026-12-06T22:45:52.114778+00:00"
+      },
+      {
+        "wallet": "0x52e71cb59c79133b9aa19d6d4827c1c36de9bca9",
+        "complete": true,
+        "records_checked": 66,
+        "attempted_at": "2026-12-06T22:45:52.114791+00:00",
+        "checked_at": "2026-12-06T22:45:52.913008+00:00"
+      },
+      {
+        "wallet": "0x53044f6c78df76654b9c1b5cffe5eda6c299b984",
+        "complete": true,
+        "records_checked": 134,
+        "attempted_at": "2026-12-06T22:45:52.913022+00:00",
+        "checked_at": "2026-12-06T22:45:53.769369+00:00"
+      },
+      {
+        "wallet": "0x534068aeb27f2e5c36a25b1ffa0d18e16dad2ccd",
+        "complete": true,
+        "records_checked": 158,
+        "attempted_at": "2026-12-06T22:45:53.769386+00:00",
+        "checked_at": "2026-12-06T22:45:54.591700+00:00"
+      },
+      {
+        "wallet": "0x535f20ec30d319ae54375d051cc5b3f2fb396dd8",
+        "complete": true,
+        "records_checked": 268,
+        "attempted_at": "2026-12-06T22:45:54.591716+00:00",
+        "checked_at": "2026-12-06T22:45:55.596163+00:00"
+      },
+      {
+        "wallet": "0x5382db64c2524777ce381a2e8ccc0ee23dff8765",
+        "complete": true,
+        "records_checked": 79,
+        "attempted_at": "2026-12-06T22:45:56.569765+00:00",
+        "checked_at": "2026-12-06T22:45:57.411129+00:00"
+      },
+      {
+        "wallet": "0x53844622d77afe561d43424fe6fcaa7f76fc621e",
+        "complete": true,
+        "records_checked": 320,
+        "attempted_at": "2026-12-06T22:45:57.411149+00:00",
+        "checked_at": "2026-12-06T22:45:58.350259+00:00"
+      },
+      {
+        "wallet": "0x538a61b18c6eb27b09369bf0500ab0c6652985e8",
+        "complete": true,
+        "records_checked": 4,
+        "attempted_at": "2026-12-06T22:45:58.350276+00:00",
+        "checked_at": "2026-12-06T22:45:59.059732+00:00"
+      },
+      {
+        "wallet": "0x538e2f90f9b269161bfd53f81b34da3b90e0050a",
+        "complete": true,
+        "records_checked": 66,
+        "attempted_at": "2026-12-06T22:45:59.059748+00:00",
+        "checked_at": "2026-12-06T22:45:59.857072+00:00"
+      },
+      {
+        "wallet": "0x53a0d3345933561bebd1a3f97182ef25f0812646",
+        "complete": true,
+        "records_checked": 6,
+        "attempted_at": "2026-12-06T22:45:59.857087+00:00",
+        "checked_at": "2026-12-06T22:46:00.561935+00:00"
+      },
+      {
+        "wallet": "0x53abaaaf1e143871aae63346a28e654859915a8b",
+        "complete": true,
+        "records_checked": 84,
+        "attempted_at": "2026-12-06T22:46:00.561950+00:00",
+        "checked_at": "2026-12-06T22:46:01.357596+00:00"
+      },
+      {
+        "wallet": "0x53bd4aefe009bf373f13ac980a55ad4e332caffe",
+        "complete": true,
+        "records_checked": 1714,
+        "attempted_at": "2026-12-06T22:46:01.357612+00:00",
+        "checked_at": "2026-12-06T22:46:03.554172+00:00"
+      },
+      {
+        "wallet": "0x53c637fc1efe05cf63bba6a643c61fe589b4c1fe",
+        "complete": true,
+        "records_checked": 185,
+        "attempted_at": "2026-12-06T22:46:03.554189+00:00",
+        "checked_at": "2026-12-06T22:46:04.392974+00:00"
+      },
+      {
+        "wallet": "0x53cfeda492293f63bf929ddd34396a16c09a8e7f",
+        "complete": true,
+        "records_checked": 16,
+        "attempted_at": "2026-12-06T22:46:04.392990+00:00",
+        "checked_at": "2026-12-06T22:46:05.110423+00:00"
+      },
+      {
+        "wallet": "0x53de6e95eff01532a59669e91fa7a3b5c8779d86",
+        "complete": true,
+        "records_checked": 50,
+        "attempted_at": "2026-12-06T22:46:05.110438+00:00",
+        "checked_at": "2026-12-06T22:46:05.935666+00:00"
       }
     ],
     "source": "WEMIX Scan API (CertiK)",
@@ -12512,7 +13103,7 @@
     "time_limit_reached": false,
     "refresh": {
       "mode": "nightly rotation",
-      "nft_count": 4237,
+      "nft_count": 4240,
       "priority_ids": [
         1358,
         3433,
@@ -12524,8 +13115,8 @@
       "page_limit": 3,
       "wallet_limit": 100,
       "max_seconds": 600,
-      "wallets_remaining": 4665,
-      "finished_at": "2026-12-05T22:44:32.435248+00:00"
+      "wallets_remaining": 4364,
+      "finished_at": "2026-12-06T22:46:07.399553+00:00"
     },
     "status": "partial"
   }
