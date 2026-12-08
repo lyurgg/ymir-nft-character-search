@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-06T22:44:24.628602+00:00",
-  "duration_seconds": 108.0,
+  "checked_at": "2026-12-08T04:55:09.398335+00:00",
+  "duration_seconds": 109.4,
   "attempted": 5000,
-  "successful": 4240,
-  "archived": 4240,
-  "new_characters": 3,
+  "successful": 4266,
+  "archived": 4266,
+  "new_characters": 26,
   "failed_ids": [
     2,
     1,
