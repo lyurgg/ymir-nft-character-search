@@ -1,7 +1,7 @@
 {
   "_format": "ymir-split-json-v1",
   "kind": "array-field",
-  "record_count": 8584,
+  "record_count": 8621,
   "parts": [
     {
       "file": "wallet_activity.part-001-8f3dc5b90ca8.json",
@@ -28,10 +28,10 @@
       "records": 2229
     },
     {
-      "file": "wallet_activity.part-005-a7590faa5473.json",
-      "bytes": 25181,
-      "sha256": "a7590faa547305e5847dcf5a78713cb551aff4936cb1324178592bebacb36954",
-      "records": 52
+      "file": "wallet_activity.part-005-d8903eafe9d6.json",
+      "bytes": 43015,
+      "sha256": "d8903eafe9d6d259bc03f508efcb57d42f509f78332e75a3ffd29f16d34f3946",
+      "records": 89
     }
   ],
   "field": "transactions",
@@ -39,22 +39,22 @@
     "schema_version": 1,
     "chain_id": 1111,
     "asset": "WEMIX",
-    "checked_at": "2026-12-11T05:07:50.055737+00:00",
+    "checked_at": "2026-12-11T08:02:08.428211+00:00",
     "source": "WEMIX Scan",
     "wallets": {
       "0xbeaabc38996609c58c1de8d30acd368ef47d5b63": {
-        "attempted_at": "2026-12-11T05:07:47.943547+00:00",
+        "attempted_at": "2026-12-11T08:02:06.117347+00:00",
         "regular": {
           "complete": true,
           "records_checked": 1000,
-          "checked_at": "2026-12-11T05:07:49.090207+00:00",
-          "attempted_at": "2026-12-11T05:07:47.945221+00:00"
+          "checked_at": "2026-12-11T08:02:07.424553+00:00",
+          "attempted_at": "2026-12-11T08:02:06.118602+00:00"
         },
         "internal": {
           "complete": true,
           "records_checked": 1000,
-          "checked_at": "2026-12-11T05:07:49.992559+00:00",
-          "attempted_at": "2026-12-11T05:07:49.091003+00:00"
+          "checked_at": "2026-12-11T08:02:08.386210+00:00",
+          "attempted_at": "2026-12-11T08:02:07.425376+00:00"
         }
       }
     },
