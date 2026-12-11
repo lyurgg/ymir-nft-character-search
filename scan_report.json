@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-11T08:00:25.223581+00:00",
-  "duration_seconds": 103.6,
+  "checked_at": "2026-12-11T16:58:04.890593+00:00",
+  "duration_seconds": 107.7,
   "attempted": 5000,
-  "successful": 4306,
-  "archived": 4306,
-  "new_characters": 1,
+  "successful": 4309,
+  "archived": 4309,
+  "new_characters": 3,
   "failed_ids": [
-    2,
     3,
+    2,
     1
   ],
   "missing_archived_ids": [],
